@@ -453,6 +453,13 @@
       "description": "A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers."
     },
     {
+      "name": "blood-mcp-http",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/lestercrafton/blood-mcp-http",
+      "description": "Sans-I/O MCP (2025-03-26 to 2026-07-28) Streamable HTTP protocol core, linear-type session/task engine, trap-safe loopback host bridge, and 18-clause conformance suite (pre-alpha, tested on Blood 0.0.21, loopback-only without TLS)."
+    },
+    {
       "name": "Claret",
       "category": "Programs",
       "subcategory": "Productivity",
@@ -1369,7 +1376,7 @@
       "description": "Official instructions and checked examples that teach coding agents to write Blood."
     },
     {
-      "name": "Blood सीखो",
+      "name": "Blood \u0938\u0940\u0916\u094b",
       "category": "Resources",
       "url": "https://github.com/TheAakashSingh/blood-seekho",
       "description": "An unofficial Blood course in Hindi and Hinglish: fifteen tested lessons with JavaScript comparisons, real compiler errors and a rangoli drawn live by Blood."
