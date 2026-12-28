@@ -261,6 +261,13 @@
       "description": "Memoizes React components automatically, like the React Compiler, with a Vite plugin and a browser playground."
     },
     {
+      "name": "blood-route",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/lestercrafton/blood-route",
+      "description": "Checks whether a reviewed intent label can be reused before an agent calls a model. Includes a CLI and a local MCP server."
+    },
+    {
       "name": "blood-watchexec",
       "category": "Programs",
       "subcategory": "Developer Tools",
