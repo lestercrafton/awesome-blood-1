@@ -1308,6 +1308,12 @@
       "description": "The official Tree-sitter grammar, with the generated parser."
     },
     {
+      "name": "blood-preflight",
+      "category": "Tooling",
+      "url": "https://github.com/lestercrafton/blood-preflight",
+      "description": "Cross-version Blood (0.0.21 to 0.0.25) compatibility checker, normalized JSON diagnostic adapter, package.blood capability auditor, and cross-language fix-hint engine with a stdio MCP bridge (pre-alpha, tested on Blood 0.0.21)."
+    },
+    {
       "name": "511 Requests in 26 Seconds",
       "category": "Articles",
       "url": "https://simonebova.com/en/writing/how-bad-is-yours",
@@ -1369,7 +1375,7 @@
       "description": "Official instructions and checked examples that teach coding agents to write Blood."
     },
     {
-      "name": "Blood सीखो",
+      "name": "Blood \u0938\u0940\u0916\u094b",
       "category": "Resources",
       "url": "https://github.com/TheAakashSingh/blood-seekho",
       "description": "An unofficial Blood course in Hindi and Hinglish: fifteen tested lessons with JavaScript comparisons, real compiler errors and a rangoli drawn live by Blood."
